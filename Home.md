@@ -47,7 +47,7 @@ This is an abbreviated version the *IMF Competitive* ruleset at the time of writ
 All of the tags above `"cards"` are mandatory, and specify the 'rules' part of the ruleset. 
 
 * `ruleset`, `portrait` and `description`: the ruleset's name, icon and description in the ruleset selector menu
-* `hammers_per_turn`: the number of times players can use the hammer each turn
+* `hammers_per_turn`: the number of times players can use the hammer each turn. Set this to 0 to disable the hammer entirely, or -1 to grant unlimited hammer use.
 * `ant_limit`: The maximum attack a card with the `ant` attack type can gain from other ants on the board. To change the starting attack value of an `ant` card, change its attack value (e.g. -1 to start with 0 atk, as it counts itself for the bonus)
 * `deck_size_min`: Minimum number of cards needed in a player's deck to play a multiplayer match
 * `max_commons_main`: Maximum number of copies of the same common card in a player's main deck
