@@ -46,16 +46,16 @@ This is an abbreviated version the *IMF Competitive* ruleset at the time of writ
 ### Ruleset Header
 All of the tags above `"cards"` are mandatory, and specify the 'rules' part of the ruleset. 
 
-* `ruleset`, `portrait` and `description`: the ruleset's name, icon and description in the ruleset selector menu
-* `hammers_per_turn`: the number of times players can use the hammer each turn. Set this to 0 to disable the hammer entirely, or -1 to grant unlimited hammer use.
-* `ant_limit`: The maximum attack a card with the `ant` attack type can gain from other ants on the board. To change the starting attack value of an `ant` card, change its attack value (e.g. -1 to start with 0 atk, as it counts itself for the bonus)
-* `deck_size_min`: Minimum number of cards needed in a player's deck to play a multiplayer match
-* `max_commons_main`: Maximum number of copies of the same common card in a player's main deck
-* `max_commons_side`: Maximum number of copies of the same common card in a player's side deck (applies to draftable side decks only)
-* `num_candles`: Number of lives given to each player at the start of a duel
-* `variable_attack_nerf`: Cards with special attack values (e.g. ants, green mage) only deal 1 damage when attacking directly
-* `allow_snuffing_candles`: Players can click on their candles to snuff one and gain a "Greater Smoke" card. At the moment the card must be named "Greater Smoke" in rulesets where this is used
-* `opt_actives`: Each players' cards with active sigils may only be activated once per turn each
-* `enable_backrow`: WIP implementation of the queue system from vanilla inscryption.
+* `ruleset`, `portrait` and `description`: the ruleset's name, icon and description in the ruleset selector menu. **Type: `string`**.
+* `hammers_per_turn`: the number of times players can use the hammer each turn. Set this to 0 to disable the hammer entirely, or -1 to grant unlimited hammer use. Type: `number`.
+* `ant_limit`: The maximum attack a card with the `ant` attack type can gain from other ants on the board. To change the starting attack value of an `ant` card, change its attack value (e.g. -1 to start with 0 atk, as it counts itself for the bonus). **Type: `number`**.
+* `deck_size_min`: Minimum number of cards needed in a player's deck to play a multiplayer match. **Type: `number`**.
+* `max_commons_main`: Maximum number of copies of the same common card in a player's main deck. **Type: `number`**.
+* `max_commons_side`: Maximum number of copies of the same common card in a player's side deck (applies to draftable side decks only). **Type: `number`**
+* `num_candles`: Number of lives given to each player at the start of a duel. **Type: `number`**.
+* `variable_attack_nerf`: Cards with special attack values (e.g. ants, green mage) only deal 1 damage when attacking directly. **Type: `boolean`**.
+* `allow_snuffing_candles`: Players can click on their candles to snuff one and gain a "Greater Smoke" card. At the moment the card must be named "Greater Smoke" in rulesets where this is used. **Type: `boolean`**.
+* `opt_actives`: Each players' cards with active sigils may only be activated once per turn each. **Type: `boolean`**.
+* `enable_backrow`: WIP implementation of the queue system from vanilla inscryption. **Type: `boolean`**.
 
 ### Card Definitions
