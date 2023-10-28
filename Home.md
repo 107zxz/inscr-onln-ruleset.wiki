@@ -59,3 +59,88 @@ All of the tags above `"cards"` are mandatory, and specify the 'rules' part of t
 * `enable_backrow`: WIP implementation of the queue system from vanilla inscryption. **Type: `boolean`**.
 
 ### Card Definitions
+Most card tag are optional and can be omit to use default.
+
+`name`<br>
+Type: `string`<br>
+Name of the card.
+
+`attack`<br>
+Type: `number`<br>
+Attack/power value of the card.
+
+`health`<br>
+Type: `number`<br>
+Health value of the card.
+
+`pixport_url` `optional`<br>
+Type: `string`<br>
+The card custom portrait url. 
+
+`description` `optional`<br>
+Type: `string`<br>
+Description of the card
+
+`blood_cost` `optional`<br>
+Type: `number`<br>
+Blood cost of the card.
+
+`bone_cost` `optional`<br>
+Type: `number`<br>
+Bone cost of the card.
+
+`energy_cost` `optional`<br>
+Type: `number`<br>
+Energy cost of the card.
+
+`mox_cost` `optional`<br>
+Type: `[("Green" | "Orange" | "Blue"), ("Green" | "Orange" | "Blue"), ("Green" | "Orange" | "Blue")]`<br>
+Mox cost of the card.
+
+`sigils` `optional`<br>
+Type: `string[]`<br>
+Sigils of the card. **IF A CARD ALREADY HAVE A ACTIVE SIGIL, OTHER SIGIL RENDERING WILL BE SKIP**
+
+`active` `optional`<br>
+Type: `boolean`<br>
+Make card sigil active sigil. **ONLY SET TO `true` IF THE CARD HAVE A ACTIVE SIGIL**
+
+`atkspecial` `optional`<br>
+Type: `"mox" | "green_mox" | "mirror" | "ant"`<br>
+Give the card variable attack power
+
+`conduit` `optional`<br>
+Type: `boolean`<br>
+Make the card conductive
+
+`rare` `optional`<br>
+Type: `boolean`<br>
+Make the card rare.
+
+`banned` `optional`<br>
+Type: `boolean`<br>
+Make the card undraftable in main deck.
+
+`nohammer` `optional`<br>
+Type: `boolean`<br>
+Make the card unhammerable.
+
+`nosac` `optional`<br>
+Type: `boolean`<br>
+Make the card unsacable.
+
+`song` `optional`<br>
+Type: `string`<br>
+Song to play when playing the card. **ONLY WORK IF THE CARD HAVE THE `Music Player` SIGIL**.
+
+`evolution` `optional`<br>
+Type: `string`<br>
+Name of the card to turn into after transforming. **ONLY WORK IF THE CARD HAVE THE `Fledgling`, `Frozen Away` or `Transformer` SIGIL**.
+
+`left_half` `optional`<br>
+Type: `string`
+Name of the card left half after splitting. **ONLY WORK IF THE CARD HAVE THE `Thick` SIGIL**.
+
+`right_half` `optional`<br>
+Type: `string`
+Name of the card right half after splitting. **ONLY WORK IF THE CARD HAVE THE `Thick` SIGIL**.
